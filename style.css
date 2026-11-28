@@ -1,0 +1,98 @@
+body {
+    /*background-image: linear-gradient(to bottom, black, #4b2f5c);*/
+    /*background-repeat: no-repeat;*/
+    /*background-attachment: fixed;*/
+}
+
+h1, h2 {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#navbarDrawer {
+    margin: 0;
+    flex-grow: 2;
+    font-size: 20px;
+}
+
+#navbarDrawer .drawer-body {
+    display: flex;
+    align-items: center;
+}
+
+#navbarDrawer .navbar-nav {
+    flex-direction: row;
+    flex-grow: 25;
+    margin-right: auto;
+}
+
+#navbarDrawer .nav-item:nth-child(4) {
+    margin-left: auto;
+
+}
+
+/*nav {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    padding: 30px 0 30px 0;*/
+/*    margin: 0 auto;*/
+/*}*/
+
+/*nav a{*/
+/*    justify-content: space-between;*/
+/*}*/
+
+.cards-members {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    margin: 5px;
+}
+
+
+.cards-events {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.form-control {
+    width: 200px;
+}
+
+.profile-picture {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-top: 15px;
+
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    /*align-self: center;*/
+}
+
+.profile-nickname {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#list-group-profile {
+    width: 18rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: 15px;
+}
+
+#log-out{
+    color: darkred;
+    text-decoration: none;
+}
+
+
+
