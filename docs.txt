@@ -1,0 +1,2 @@
+add routes for RUD Users and Members in index.php
+added events CRUD 
